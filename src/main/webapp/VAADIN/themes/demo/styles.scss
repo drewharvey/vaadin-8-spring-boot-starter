@@ -19,6 +19,7 @@ html {
   flex-direction: row;
   height: 100%;
   width: 100%;
+  overflow:scroll;
 }
 
 .sidebar {
@@ -99,11 +100,11 @@ html {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
-  overflow: hidden;
+  overflow: scroll;
 }
 
 .content {
   width: 100%;
   flex-grow:1;
-  overflow: hidden;
+  overflow: scroll;
 }
